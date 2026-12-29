@@ -1,6 +1,6 @@
 # Suporte Unificado
 
-Programinha de suporte que desenvolvi para auxiliar nas minhas demandas do dia a dia no suporte de TI, reunindo num menu só as tarefas que eu mais uso no atendimento presencial e remoto.
+Programa de suporte que desenvolvi para auxiliar nas minhas demandas do dia a dia no suporte de TI, reunindo num menu só as tarefas que eu mais uso no atendimento presencial e remoto.
 
 É um arquivo `.bat` para Windows. Ao abrir, ele se copia localmente, pede elevação de administrador e mostra o menu inicial com duas frentes: suporte remoto e suporte presencial. Os logs e relatórios ficam salvos na máquina para consulta depois.
 
